@@ -3,7 +3,7 @@
 * Nacrtana kutija
 * Implementirano kretanje kutije levo-desno i spustanje na dole
 
-### Plan za sledecu nedelju:
+### Plan za dalje:
 
 * Ubacivanje skora igraca
 
